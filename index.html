@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tayyaba Ramzan — Statistics, Finance & AI</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6efe4;--surface:#fffaf1;--ink:#2a1f2d;--muted:#75677a;--line:#e2d6c3;--accent:#c2410c;--accent2:#6d28d9;--chip:#efe3cf}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17121c;--surface:#211a28;--ink:#f3ebf5;--muted:#a898ae;--line:#352b3e;--accent:#fb923c;--accent2:#a78bfa;--chip:#2b2233}}
+:root[data-theme="dark"]{--bg:#17121c;--surface:#211a28;--ink:#f3ebf5;--muted:#a898ae;--line:#352b3e;--accent:#fb923c;--accent2:#a78bfa;--chip:#2b2233}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--bg)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-family:"Fraunces",Georgia,serif;font-size:1.3rem;font-weight:700;text-decoration:none}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:18px;align-items:center;font-size:.9rem}
+.links a{text-decoration:none;color:var(--muted)}.links a:hover{color:var(--ink)}
+button{font:inherit;cursor:pointer;color:inherit}
+.tbtn{border:1px solid var(--line);background:var(--surface);border-radius:99px;width:36px;height:36px}
+.hero{padding:70px 0 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:.8rem;border:1px solid var(--line);background:var(--surface);padding:5px 12px;border-radius:99px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#16a34a;animation:p 1.8s infinite}
+@keyframes p{50%{opacity:.3}}
+h1{font-size:clamp(2.6rem,7vw,5rem);margin:18px 0 10px}
+h1 em{color:var(--accent);font-style:italic}
+.role{font-size:1.25rem;color:var(--accent2);font-weight:600;min-height:1.8em}
+.cur{border-right:2px solid var(--accent2);margin-left:2px;animation:p 1s infinite}
+.lead{color:var(--muted);max-width:560px;margin:14px 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:99px;text-decoration:none;font-weight:600;border:1px solid var(--ink);transition:.25s}
+.btn.p{background:var(--ink);color:var(--bg)}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,var(--accent),var(--accent2));display:grid;place-items:center;position:relative;overflow:hidden}
+.portrait b{font-family:"Fraunces",Georgia,serif;font-size:6rem;color:#fff;opacity:.95}
+.portrait i{position:absolute;border-radius:50%;background:rgba(255,255,255,.18);animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-18px)}}
+.marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;margin:30px 0}
+.marq div{display:inline-block;animation:m 28s linear infinite;font-family:"Fraunces",Georgia,serif;font-size:1.5rem}
+.marq span{margin:0 18px;color:var(--accent)}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:60px 0}
+.sec-n{color:var(--accent);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);max-width:760px}
+h2 em{color:var(--accent);font-style:italic}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;margin-top:26px}
+.about p{color:var(--muted);margin:0 0 14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{font-family:"Fraunces",Georgia,serif;font-size:2.2rem;color:var(--accent2);display:block}
+.stat span{font-size:.82rem;color:var(--muted)}
+.tl{margin-top:28px;border-left:2px solid var(--line);padding-left:22px;display:grid;gap:18px}
+.tl div{position:relative}.tl div::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl small{color:var(--muted)}.tl b{display:block}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:30px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;transition:.3s}
+.sk:hover{transform:translateY(-6px);border-color:var(--accent)}
+.sk h3{font-size:1.2rem;margin:8px 0 4px}.sk small{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chip{background:var(--chip);border-radius:99px;padding:3px 11px;font-size:.78rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.f{border:1px solid var(--line);background:var(--surface);padding:7px 16px;border-radius:99px;font-size:.88rem;transition:.2s}
+.f.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;cursor:pointer}
+.card:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 18px 36px rgba(60,30,80,.16)}
+.card.hide{display:none}
+.art{height:130px;display:flex;align-items:flex-end;justify-content:space-between;padding:14px 18px;color:#fff;position:relative;overflow:hidden}
+.art .em{font-size:3rem;position:absolute;right:14px;top:6px;transition:.4s}
+.card:hover .em{transform:scale(1.25) rotate(8deg)}
+.art .no{font-family:"Fraunces",Georgia,serif;font-size:1.1rem;opacity:.85}
+.tag{background:rgba(255,255,255,.22);padding:2px 10px;border-radius:99px;font-size:.74rem}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font-size:1.3rem}.body p{margin:0;color:var(--muted);font-size:.92rem}
+.more{max-height:0;overflow:hidden;transition:max-height .45s;color:var(--muted);font-size:.88rem}
+.card.open .more{max-height:260px}
+.more ul{margin:8px 0;padding-left:18px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:.85rem}
+.row a{font-weight:600;color:var(--accent);text-decoration:none}
+.note{color:var(--muted);font-size:.85rem;margin-top:18px}
+.contact{background:var(--ink);color:var(--bg);border-radius:30px;padding:48px 34px;text-align:center}
+.contact h2{margin:0 auto 14px}.contact h2 em{color:var(--accent)}
+.contact p{opacity:.75;max-width:520px;margin:0 auto 22px}
+.contact .btn{border-color:var(--bg);color:var(--bg);margin:5px}
+.contact .btn.p{background:var(--bg);color:var(--ink)}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:30px 0 40px}
+.rv{opacity:0;transform:translateY(26px);transition:.8s}.rv.in{opacity:1;transform:none}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:99px;transition:.4s;z-index:30}
+#toast.s{transform:translate(-50%,0)}
+@media(max-width:760px){.hero,.about{grid-template-columns:1fr}.portrait{max-width:260px}.links a.h{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Tayyaba<span>.</span></a>
+<div class="links"><a class="h" href="#about">About</a><a class="h" href="#skills">Skills</a><a class="h" href="#projects">Projects</a><a href="#contact">Contact</a>
+<button class="tbtn" id="tg" aria-label="Toggle theme">◐</button></div>
+</nav></div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+<div>
+<span class="eyebrow"><i class="dot"></i> Open to internships &amp; analyst roles</span>
+<h1>Tayyaba <em>Ramzan</em></h1>
+<div class="role"><span id="ty"></span><span class="cur"></span></div>
+<p class="lead">BS Statistics with Finance student (GPA 3.7) and AI Trainee at YouExcel Training, backed by 9+ years of teaching and school administration. I bring numbers, structure and clear communication to every problem.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="portrait"><i style="width:90px;height:90px;left:-20px;top:30px"></i><i style="width:60px;height:60px;right:20px;bottom:50px;animation-delay:-3s"></i><b>TR</b></div>
+</div>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section id="about" class="rv">
+<div class="sec-n">(01) About me</div>
+<h2>Where <em>statistics</em>, finance and teaching meet.</h2>
+<div class="about">
+<div>
+<p>I'm a final-year Statistics with Finance student at Federal Urdu University, Karachi, trained in SPSS, Minitab, EViews, R and RStudio, with coursework in statistical analysis, financial modelling and data analysis.</p>
+<p>Since October 2026 I've been an AI Trainee at YouExcel Training, building research and analytical skills in applied AI. Alongside, I've spent over nine years at New Crescent Educational Academy, teaching, running school office administration and coordinating events — which taught me reliability, leadership and how to explain complex ideas simply.</p>
+<div class="tl">
+<div><small>Oct 2026 — Present</small><b>AI Trainee · YouExcel Training</b></div>
+<div><small>2023 — 2027</small><b>BS Statistics with Finance · FUUAST, Karachi</b></div>
+<div><small>9+ years</small><b>Teacher &amp; Administrator · New Crescent Educational Academy</b></div>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b data-n="3.7" data-d="1">0</b><span>Latest GPA</span></div>
+<div class="stat"><b data-n="9" data-s="+">0</b><span>Years teaching &amp; admin</span></div>
+<div class="stat"><b data-n="19">0</b><span>GitHub repositories</span></div>
+<div class="stat"><b data-n="3">0</b><span>Languages spoken</span></div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<div class="sec-n">(02) Skills &amp; expertise</div>
+<h2>Analytical tools, <em>creative</em> hands, steady leadership.</h2>
+<div class="skills">
+<div class="sk"><div>📊</div><h3>Statistics &amp; Analytics</h3><small>Academic core</small><div class="chips"><span class="chip">SPSS</span><span class="chip">Minitab</span><span class="chip">EViews</span><span class="chip">R / RStudio</span><span class="chip">Data analysis</span></div></div>
+<div class="sk"><div>💹</div><h3>Finance &amp; Modelling</h3><small>Academic core</small><div class="chips"><span class="chip">Financial modelling</span><span class="chip">Statistical analysis</span><span class="chip">Research design</span></div></div>
+<div class="sk"><div>🤖</div><h3>AI &amp; Python</h3><small>Currently training</small><div class="chips"><span class="chip">Python</span><span class="chip">AI fundamentals</span><span class="chip">Research</span><span class="chip">Proposal writing</span></div></div>
+<div class="sk"><div>🎨</div><h3>Design &amp; Office</h3><small>Practised daily</small><div class="chips"><span class="chip">Graphic design</span><span class="chip">MS Word</span><span class="chip">Excel</span><span class="chip">PowerPoint</span><span class="chip">CIT</span></div></div>
+<div class="sk"><div>🧭</div><h3>Leadership &amp; People</h3><small>9+ years</small><div class="chips"><span class="chip">Classroom management</span><span class="chip">Team coordination</span><span class="chip">Event planning</span><span class="chip">Problem solving</span></div></div>
+<div class="sk"><div>🗣️</div><h3>Languages</h3><small>Communication</small><div class="chips"><span class="chip">Urdu — Fluent</span><span class="chip">Punjabi — Fluent</span><span class="chip">English — Conversational</span></div></div>
+</div>
+</section>
+
+<section id="projects" class="rv">
+<div class="sec-n">(03) Selected projects</div>
+<h2>Work from my <em>GitHub</em>, one card at a time.</h2>
+<div class="filters" id="fl"></div>
+<div class="grid" id="gr"></div>
+<p class="note">Tap a card to expand it. Showing 6 of 19 public repositories — <a href="https://github.com/TayyababinteRamzan" target="_blank" rel="noopener">see them all on GitHub</a>.</p>
+</section>
+
+<section id="contact" class="rv">
+<div class="contact">
+<div class="sec-n" style="color:var(--accent)">(04) Contact</div>
+<h2>Have a role or project that needs <em>sharp numbers</em>?</h2>
+<p>I'm based in Karachi, Pakistan and happy to work remotely. Write to me — I read every message.</p>
+<a class="btn p" href="mailto:tayyabaramzan230@gmail.com">tayyabaramzan230@gmail.com</a>
+<button class="btn" id="cp">Copy email</button><br>
+<a class="btn" href="tel:+923278286475">032-78286475</a>
+<a class="btn" href="https://www.linkedin.com/in/tayyabaramzan-9a528b392" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/TayyababinteRamzan" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Tayyaba Ramzan · Karachi, Pakistan</footer>
+<div id="toast">Email copied ✓</div>
+
+<script>
+var P=[
+{t:"AI-Assisted Hospital",c:"AI",e:"🏥",g:["#c2410c","#7c2d12"],d:"A proposal package for an AI-assisted connected patient flow system for JPMC.",m:["Proposal PDF and cover letter","Slide deck (PPTX) presenting the system","Week 14 installation status report"],k:["AI","Healthcare","Proposal"],u:"AI--Assisted-Hospital"},
+{t:"Python All Work",c:"Python",e:"🐍",g:["#6d28d9","#312e81"],d:"A collection of my Python practice and coursework in one repository.",m:["Python exercises and scripts","Learning log from my AI traineeship"],k:["Python","Practice"],u:"python-all-work"},
+{t:"Consulting Firm",c:"Business",e:"💼",g:["#0f766e","#134e4a"],d:"A consulting-firm project that combines business thinking with structured analysis.",m:["Business case and planning work","Client-facing presentation style"],k:["Consulting","Strategy"],u:"consulting-firm"},
+{t:"University Admission Campaign",c:"Business",e:"🎓",g:["#be185d","#831843"],d:"A campaign project for university admissions, drawing on my years in education.",m:["Campaign planning","Audience and outreach thinking"],k:["Marketing","Education"],u:"University-admission-campaign"},
+{t:"11.11 Sales Campaign — Retail",c:"Business",e:"🛍️",g:["#d97706","#92400e"],d:"A retail sales campaign plan built around the 11.11 shopping event.",m:["Retail promotion planning","Sales-focused campaign design"],k:["Retail","Sales","Campaign"],u:"11.11-sales-campaign-retail"},
+{t:"Tayyaba-Ramzan",c:"Profile",e:"👩‍💻",g:["#2563eb","#1e3a8a"],d:"My GitHub profile repository — the front door to my work.",m:["Introduction and background","Links to my work"],k:["Profile"],u:"Tayyaba-Ramzan"}
+];
+var gr=document.getElementById('gr'),fl=document.getElementById('fl');
+gr.innerHTML=P.map(function(p,i){return '<article class="card" data-c="'+p.c+'"><div class="art" style="background:linear-gradient(135deg,'+p.g[0]+','+p.g[1]+')"><span class="no">0'+(i+1)+'</span><span class="em">'+p.e+'</span><span class="tag">'+p.c+'</span></div><div class="body"><h3>'+p.t+'</h3><p>'+p.d+'</p><div class="more"><ul>'+p.m.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div><div class="chips">'+p.k.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><div class="row"><span style="color:var(--muted)">Tap to expand</span><a href="https://github.com/TayyababinteRamzan/'+p.u+'" target="_blank" rel="noopener">View repo →</a></div></div></article>'}).join('');
+['All','AI','Python','Business','Profile'].forEach(function(c,i){var b=document.createElement('button');b.className='f'+(i?'':' on');b.textContent=c;b.onclick=function(){document.querySelectorAll('.f').forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.querySelectorAll('.card').forEach(function(k){k.classList.toggle('hide',c!=='All'&&k.dataset.c!==c)})};fl.appendChild(b)});
+gr.addEventListener('click',function(e){var c=e.target.closest('.card');if(c&&!e.target.closest('a'))c.classList.toggle('open')});
+var W=['Statistics','Finance','AI Training','Data Analysis','Research','Python','Graphic Design','Leadership'];
+var h=W.concat(W).map(function(w){return w+'<span>✦</span>'}).join('');document.getElementById('mq').innerHTML=h+h;
+var R=['Statistics & Finance Student','AI Trainee','Data-minded Educator'],ri=0,ci=0,del=false,ty=document.getElementById('ty');
+(function tick(){var w=R[ri];ci+=del?-1:1;ty.textContent=w.slice(0,ci);var s=del?35:75;if(!del&&ci===w.length){del=true;s=1400}else if(del&&ci===0){del=false;ri=(ri+1)%R.length;s=300}setTimeout(tick,s)})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(function(n){if(n.dataset.done)return;n.dataset.done=1;var T=+n.dataset.n,D=+(n.dataset.d||0),S=n.dataset.s||'',st=null;(function f(t){st=st||t;var p=Math.min((t-st)/1200,1);n.textContent=(T*p).toFixed(D)+S;if(p<1)requestAnimationFrame(f)})(performance.now())})}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(x){io.observe(x)});
+document.getElementById('tg').onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+document.getElementById('cp').onclick=function(){var t=document.getElementById('toast');try{navigator.clipboard.writeText('tayyabaramzan230@gmail.com')}catch(e){}t.classList.add('s');setTimeout(function(){t.classList.remove('s')},1800)};
+</script>
+</body>
+</html>
